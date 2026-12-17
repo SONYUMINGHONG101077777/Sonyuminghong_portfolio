@@ -4,13 +4,9 @@ import {
   FaFacebookF,
   FaGithub,
   FaInstagram,
-  SiLaravel,   // ← បន្ថែម
-  SiPhp,       // ← (ជាជម្រើស)
-  SiMysql,
   FaTelegramPlane,
   FaYoutube,
 } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
 import {
   SiReact,
   SiTailwindcss,
@@ -19,8 +15,8 @@ import {
   SiNodedotjs,
   SiGit,
   SiFigma,
-  SiLaravel,   // ← បន្ថែម
-  SiPhp,       // ← (ជាជម្រើស)
+  SiLaravel,
+  SiPhp,
   SiMysql,
 } from "react-icons/si";
 import { TbBrandAdobePhotoshop } from "react-icons/tb";
