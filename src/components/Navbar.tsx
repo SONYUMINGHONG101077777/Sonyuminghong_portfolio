@@ -5,8 +5,11 @@ import ThemeToggle from "./ThemeToggle";
 
 const links = [
   { href: "#about", label: "អំពីខ្ញុំ" },
+  { href: "#education", label: "ប្រវត្តិសិក្សា" },
   { href: "#skills", label: "ជំនាញ" },
   { href: "#projects", label: "គម្រោង" },
+  { href: "#videos", label: "វីដេអូ" },
+  { href: "#gallery", label: "រូបភាព" },
   { href: "#contact", label: "ទំនាក់ទំនង" },
 ];
 
@@ -42,7 +45,7 @@ export default function Navbar() {
           <span className="text-accent">.</span>
         </a>
 
-        <ul className="hidden gap-8 md:flex">
+        <ul className="hidden gap-6 lg:flex">
           {links.map((l) => (
             <li key={l.href}>
               <a
@@ -65,7 +68,7 @@ export default function Navbar() {
         <div className="flex items-center gap-3">
           <ThemeToggle />
           <button
-            className="text-body md:hidden"
+            className="text-body lg:hidden"
             onClick={() => setOpen((v) => !v)}
             aria-label="Toggle menu"
           >
@@ -75,7 +78,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <ul className="border-t border-line bg-page px-6 py-3 md:hidden">
+        <ul className="border-t border-line bg-page px-6 py-3 lg:hidden">
           {links.map((l) => (
             <li key={l.href}>
               <a
